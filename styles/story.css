@@ -1,0 +1,162 @@
+.reading-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 60;
+  height: 2px;
+  pointer-events: none;
+  background: var(--teal);
+  transform-origin: left;
+  transform: scaleX(var(--read, 0));
+}
+.concept-frame {
+  width: 100%;
+  display: block;
+}
+.service-symbol {
+  display: none;
+}
+@media (min-width: 600px) {
+  .service-symbol {
+    display: block;
+    color: var(--accent);
+  }
+}
+.invitation h2 span {
+  display: block;
+}
+.timeline li {
+  position: relative;
+}
+@media (max-width: 839px) {
+  .timeline:before {
+    height: var(--track-length, 80%);
+  }
+}
+.timeline li:before {
+  transition:
+    background-color 0.42s,
+    box-shadow 0.42s,
+    transform 0.6s var(--ease);
+}
+.timeline li.reached:before {
+  transform: scale(1.15);
+}
+@keyframes arrive {
+  from {
+    translate: 0 24px;
+    opacity: 0.12;
+  }
+  to {
+    translate: 0 0;
+    opacity: 1;
+  }
+}
+@keyframes accent-in {
+  from {
+    translate: 0 9px;
+    opacity: 0.35;
+  }
+  to {
+    translate: 0 0;
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero h1 {
+    animation: arrive 0.74s var(--ease);
+  }
+  .hero h1 span {
+    animation: accent-in 0.75s 0.08s var(--ease) backwards;
+  }
+  .hero p {
+    animation: arrive 0.72s 0.13s var(--ease) backwards;
+  }
+
+  [data-reveal] {
+    --wait: var(--delay, 0s);
+    transition:
+      translate 0.72s var(--ease) var(--wait),
+      opacity 0.6s var(--ease) var(--wait),
+      scale 0.7s var(--ease) var(--wait),
+      clip-path 0.7s var(--ease) var(--wait),
+      transform 0.35s,
+      box-shadow 0.35s,
+      background-color 0.35s,
+      color 0.25s;
+  }
+  p[data-reveal] {
+    --wait: 0.1s;
+  }
+  .invitation .btn[data-reveal] {
+    --wait: 0.22s;
+  }
+  [data-reveal='above'] {
+    --offset: -22px;
+  }
+  [data-reveal='below'] {
+    --offset: 24px;
+  }
+  [data-reveal]:not([data-reveal='inside']):not(:focus-within) {
+    --wait: 0s;
+    translate: 0 var(--offset);
+    opacity: 0.18;
+    transition-duration: 0.32s;
+  }
+  [data-reveal]:focus-within {
+    transition: none;
+    --wait: 0s;
+  }
+  :is(.compare, .values-art)[data-reveal] {
+    clip-path: inset(-4%);
+  }
+  :is(.compare, .values-art)[data-reveal='below']:not(:focus-within) {
+    clip-path: inset(0 0 14%);
+  }
+  :is(.compare, .values-art)[data-reveal='above']:not(:focus-within) {
+    clip-path: inset(14% 0 0);
+  }
+  .service[data-reveal] > span,
+  .service[data-reveal] .service-symbol svg,
+  .bento [data-reveal] svg {
+    transition:
+      translate 0.65s var(--ease) calc(var(--wait) + 0.08s),
+      transform 0.35s;
+    translate: 0 calc(var(--offset, 0px) * 0.35);
+  }
+  .timeline[style] li p {
+    transition:
+      translate 0.65s var(--ease),
+      opacity 0.6s var(--ease);
+  }
+  .timeline[style] li:not(.reached) p {
+    translate: 0 16px;
+    opacity: 0.55;
+  }
+}
+@media (min-width: 840px) and (prefers-reduced-motion: no-preference) {
+  :is(.model, .service, .solutions li)[data-reveal]:not([data-reveal='inside']):not(:focus-within) {
+    scale: 0.985;
+  }
+  .solutions li[data-reveal] .concept-frame {
+    transition: rotate 0.72s var(--ease) var(--wait);
+    rotate: x 0deg;
+  }
+  .solutions li[data-reveal='below'] .concept-frame {
+    rotate: x 7deg;
+  }
+  .solutions li[data-reveal='above'] .concept-frame {
+    rotate: x -7deg;
+  }
+}
+.motion-paused .hero :is(h1, h1 span, p) {
+  animation: none !important;
+}
+.motion-paused .timeline li:before,
+.timeline:not([style]) li:before {
+  background: var(--teal);
+}
+@media (prefers-reduced-motion: reduce) {
+  .timeline li:before {
+    background: var(--teal);
+  }
+}

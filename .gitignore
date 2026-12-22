@@ -1,0 +1,10 @@
+node_modules
+.next
+.check
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+preview.html
+WebSpaced-*.html
+*.zip

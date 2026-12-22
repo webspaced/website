@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 680 630">
+<defs>
+<linearGradient id="edge"><stop stop-color="#defaf9"/><stop offset=".08" stop-color="#75aeaf"/><stop offset=".48" stop-color="#d9fafa"/><stop offset=".51" stop-color="#77b3b8"/><stop offset=".92" stop-color="#328e90"/><stop offset="1" stop-color="#c0fffa"/></linearGradient>
+<linearGradient id="ice" x2=".9" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#d8f9f7"/><stop offset="1" stop-color="#71cdc6"/></linearGradient>
+<linearGradient id="face" x2="1" y2=".4"><stop stop-color="#60efe0"/><stop offset=".42" stop-color="#1dbbaa"/><stop offset="1" stop-color="#087269"/></linearGradient>
+<linearGradient id="side"><stop stop-color="#139789"/><stop offset=".2" stop-color="#06575c"/><stop offset=".44" stop-color="#16877b"/><stop offset=".46" stop-color="#044852"/><stop offset=".8" stop-color="#083948"/><stop offset="1" stop-color="#148b84"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+<path id="plate" d="M89 301Q75 293 89 285L325 150Q340 142 355 150L591 285Q605 293 591 301L355 436Q340 444 325 436Z"/>
+<g id="layer" stroke="white"><path fill="url(#edge)" d="M82 293V313Q82 317 89 321L325 456Q340 464 355 456L591 321Q598 317 598 313V293Z"/><use xlink:href="#plate" fill="url(#ice)"/><use xlink:href="#plate" transform="translate(17 14.65) scale(.95)" fill="none"/></g>
+<path id="ws" d="M0 5H25L71 73 125 5 139 21 71 108Z M43 5H68L89 36 75 54Z M98 87L114 68 117 71 168 5H255L239 26H178L115 108Z M174 46H233L255 76 232 107H137L154 86H222L230 76 223 67H172L164 60Z"/>
+<g id="trace" fill="none" stroke="#299e98"><path d="M0 228L100 286V371L208 433M25 194L143 262V336L269 408M0 420L80 466H149L235 515M175 82V161L235 196M210 63V132L275 170"/><g fill="#bbf7ed" stroke-width="2"><circle cx="100" cy="286" r="4"/><circle cx="149" cy="466" r="4"/><circle cx="25" cy="194" r="4"/><circle cx="175" cy="82" r="4"/><circle cx="210" cy="63" r="4"/><circle cx="235" cy="515" r="4"/><circle cx="143" cy="336" r="4"/></g></g>
+</defs>
+<g opacity=".52"><use xlink:href="#trace"/><use xlink:href="#trace" transform="translate(680 625) scale(-1)"/></g>
+<use xlink:href="#plate" y="129" fill="#0e656b" opacity=".35" filter="url(#blur)"/>
+<use xlink:href="#layer" y="102" opacity=".75"/>
+<use xlink:href="#plate" y="85" fill="#017972" opacity=".6" filter="url(#blur)"/>
+<use xlink:href="#layer" y="51" opacity=".87"/>
+<use xlink:href="#plate" y="39" fill="#07928a" filter="url(#blur)" opacity=".5"/>
+<use xlink:href="#layer"/>
+<g transform="translate(340 290) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)">
+<use xlink:href="#ws" fill="#00464b" filter="url(#blur)"/>
+</g>
+<use xlink:href="#ws" transform="translate(340 290) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 289) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 288) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 287) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 286) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 285) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 284) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 283) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 282) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 281) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 280) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 279) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 278) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 277) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 276) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 275) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 274) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 273) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 272) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 271) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 270) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 269) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 268) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 267) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 266) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 265) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 264) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 263) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 262) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 261) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 260) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 259) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 258) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 257) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 256) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 255) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 254) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 253) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 252) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 251) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 250) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 249) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 248) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 247) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#side)" />
+<use xlink:href="#ws" transform="translate(340 246) matrix(1.24 -.71 1.23 .71 0 0) translate(-127 -55)" fill="url(#face)" stroke="#a1fff5" stroke-width="1"/>
+<g fill="#117c76"><path transform="translate(95 140)" d="M-6 0H6M0 -6V6" stroke="#439d99"/><path transform="translate(575 105)" d="M-6 0H6M0 -6V6" stroke="#439d99"/><path transform="translate(592 518)" d="M-6 0H6M0 -6V6" stroke="#439d99"/><path transform="translate(105 533)" d="M-6 0H6M0 -6V6" stroke="#439d99"/></g></svg>
+
